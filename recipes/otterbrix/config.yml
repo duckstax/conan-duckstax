@@ -1,3 +1,5 @@
 versions:
+  "1.0.0b2-rc-8":
+    folder: "1.x"
   "1.0.0b2-rc-7":
     folder: "1.x"
