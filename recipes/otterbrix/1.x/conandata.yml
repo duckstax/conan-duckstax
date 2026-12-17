@@ -1,16 +1,16 @@
 sources:
+  "1.0.0b2-rc-10":
+    url: "https://github.com/otterbrix/otterbrix/archive/refs/tags/1.0.0b2-rc-10.tar.gz"
+    sha256: "d593599a8b860ff3ff667fb686bbb4f3835a516dd8c5d464dd44bf7184b79add"
   "1.0.0b2-rc-9":
     url: "https://github.com/otterbrix/otterbrix/archive/refs/tags/1.0.0b2-rc-9.tar.gz"
     sha256: "6a5d93eaf9a8873d63afdbec350719da63686a9c3387ee5d059373a8f70a53f7"
-  "1.0.0b2-rc-8":
-    url: "https://github.com/otterbrix/otterbrix/archive/refs/tags/1.0.0b2-rc-8.tar.gz"
-    sha256: "43f33bb9f4764497c1cf697a4994716eda3bc8975b5d8438cbec232d93d06d59"
 patches:
-  "1.0.0b2-rc-9":
+  "1.0.0b2-rc-10":
     - patch_file: "patches/fix-flex-bison-output-dir.patch"
       patch_description: "Create output directory for flex/bison generated files"
       patch_type: "bugfix"
-  "1.0.0b2-rc-8":
+  "1.0.0b2-rc-9":
     - patch_file: "patches/fix-flex-bison-output-dir.patch"
       patch_description: "Create output directory for flex/bison generated files"
       patch_type: "bugfix"
