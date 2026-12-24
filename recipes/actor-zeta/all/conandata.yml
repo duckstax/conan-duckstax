@@ -1,4 +1,7 @@
 sources:
+  "2.0.2":
+    url: "https://github.com/otterbrix/actor-zeta/archive/2.0.2.tar.gz"
+    sha256: "4565673b518f03ae80e7210372bd2438c291cd24aa5e99153934c222245b53a3"
   "2.0.1":
     url: "https://github.com/otterbrix/actor-zeta/archive/2.0.1.tar.gz"
     sha256: "a68f0bfd0c236008fa788c13c909fad5ed01609b02d877792b248070fed64425"
