@@ -7,7 +7,7 @@ Conan recipes for DuckStax packages. Compatible with [conan-center-index](https:
 | Package | Description | Latest Version |
 |---------|-------------|----------------|
 | **actor-zeta** | C++ virtual actor model implementation | 2.0.2          |
-| **otterbrix** | Open-source framework for analytical applications | 1.0.0b2-rc-11   |
+| **otterbrix** | Open-source framework for analytical applications | 1.0.0b2-rc-12   |
 
 ## Usage
 
@@ -49,7 +49,7 @@ conan create recipes/actor-zeta/all --version=2.0.2 \
   --build=missing
 
 # Build otterbrix (depends on actor-zeta)
-conan create recipes/otterbrix/1.x --version=1.0.0b2-rc-11 \
+conan create recipes/otterbrix/1.x --version=1.0.0b2-rc-12 \
   -o "actor-zeta/*:cxx_standard=20" \
   -s build_type=Release \
   --build=missing
@@ -66,6 +66,19 @@ conan create recipes/otterbrix/1.x --version=1.0.0b2-rc-11 \
 | `cxx_standard` | 20 | 20 |
 | `exceptions_disable` | True/False | False |
 | `rtti_disable` | True/False | False |
+
+### otterbrix
+
+| Option | Values | Default |
+|--------|--------|---------|
+| `shared` | True/False | False |
+| `build_python` | True/False | False |
+| `sanitizer` | none/address/thread | none |
+
+`sanitizer` builds otterbrix instrumented and passes the matching `-fsanitize=` compile and link flags to
+consumers (`-o "otterbrix/*:sanitizer=address"`). For `thread`, actor-zeta must be instrumented as well, otherwise
+ThreadSanitizer reports false races; use the
+[`profiles/tsan`](https://github.com/otterbrix/otterbrix/blob/1.0.0b2-rc-12/profiles/tsan) host profile from otterbrix.
 
 ## Repository Structure
 
